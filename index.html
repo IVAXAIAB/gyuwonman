@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>규원 — 이규원 | 3D 리퀴드 글래스 아카이브</title>
+  <meta name="description" content="유튜브 크리에이터가 되고 싶은 다재다능 소년 이규원의 개인 소개, 나무위키 프로필, 게임 티어, 3D 실루엣 인터랙티브 데스크 셋업 아카이브." />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-active-tab="overview">
+  <!-- Motion-Graphics Ambient Noise & Volumetric Backdrop -->
+  <div class="ambient-noise-layer" aria-hidden="true"></div>
+  <div class="ambient-glow-layer" aria-hidden="true"></div>
+
+  <!-- Global Real-Time Pointer Micro-Lightning & Localized Light Canvas -->
+  <canvas class="pointer-fx-canvas" id="pointerFxCanvas" aria-hidden="true"></canvas>
+
+  <!-- Right-Edge Architectural Ruler Scale -->
+  <aside class="ruler-rail" aria-hidden="true">
+    <div class="ruler-ticks" id="rulerTicks"></div>
+    <div class="ruler-indicator" id="rulerIndicator"></div>
+  </aside>
+
+  <!-- Floating Liquid Glass Top Navigation Bar -->
+  <header class="top-nav-wrap">
+    <nav class="top-nav glass-surface" aria-label="주 내비게이션">
+      <button class="brand-btn ui-btn" data-tab-target="overview" aria-label="이규원 홈으로 이동">
+        <span class="brand-name">규원</span>
+        <span class="brand-sub">ARCHIVE</span>
+      </button>
+
+      <div class="nav-links" role="tablist" aria-label="페이지 탭">
+        <button class="nav-link ui-btn is-active" role="tab" aria-selected="true" data-tab-target="overview">Overview</button>
+        <button class="nav-link ui-btn" role="tab" aria-selected="false" data-tab-target="gear">Gear <span class="nav-badge">3D</span></button>
+        <button class="nav-link ui-btn" role="tab" aria-selected="false" data-tab-target="wiki">Wiki</button>
+        <button class="nav-link ui-btn" data-tab-target="overview" data-scroll-target="#journey-section">Journey</button>
+      </div>
+
+      <button class="nav-cta ui-btn" data-tab-target="gear">
+        <span>3D 데스크 보기</span>
+        <span class="cta-sq" aria-hidden="true">↗</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <!-- =========================================================
+         TAB 1: OVERVIEW (Full 3D Liquid Glass + Apple Scroll FX)
+         ========================================================= -->
+    <div class="tab-panel is-active" id="tab-overview" data-tab-panel="overview">
+      <!-- 01. HERO BANNER (Real-Time Mouse Gradient + Pure Monochrome 규원) -->
+      <section class="hero-section" id="heroSection">
+        <div class="hero-canvas glass-surface" id="heroCanvas">
+          <!-- Real-Time Pure Multi-Color Shifting Gradient Canvas (Zero 2D Shapes!) -->
+          <canvas class="hero-mesh-canvas" id="heroMeshCanvas" aria-hidden="true"></canvas>
+          <!-- Subtle Motion-Graphics Micro-Circle Halftone Pattern -->
+          <div class="hero-ae-dots" aria-hidden="true"></div>
+          <div class="hero-scrim" aria-hidden="true"></div>
+
+          <div class="hero-inner">
+            <div class="hero-top-grid">
+              <div class="hero-headline-block">
+                <p class="micro-label micro-label--accent">PERSONAL ARCHIVE · EST. 2005</p>
+                <h1 class="hero-display">
+                  ONE DREAM,<br />
+                  ZERO DETOURS.
+                </h1>
+              </div>
+
+              <div class="hero-aside-block">
+                <p class="hero-subcopy">
+                  어릴 적부터 유튜브 크리에이터의 꿈을 향해 단 한 번도 노선을 틀지 않은
+                  다재다능 소년 <strong>이규원</strong>의 프로필, 역량, 서사 그리고 3D 데스크 셋업 아카이브.
+                </p>
+                <div class="hero-cta-row">
+                  <button class="btn-primary ui-btn" data-tab-target="gear">
+                    <span>3D 장비 셋업 보기</span>
+                    <span class="btn-sq btn-sq--accent" aria-hidden="true">→</span>
+                  </button>
+                  <button class="btn-glass ui-btn" data-tab-target="wiki">
+                    <span>나무위키 프로필</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-bottom">
+              <div class="hero-meta-strip">
+                <div class="hero-meta-item">
+                  <span class="meta-k">BIRTH</span>
+                  <span class="meta-v">2005.07.29</span>
+                </div>
+                <div class="hero-meta-item">
+                  <span class="meta-k">BASE</span>
+                  <span class="meta-v">YATAP, BUNDANG</span>
+                </div>
+                <div class="hero-meta-item">
+                  <span class="meta-k">MBTI</span>
+                  <span class="meta-v">ISTP</span>
+                </div>
+                <div class="hero-meta-item">
+                  <span class="meta-k">MAJOR</span>
+                  <span class="meta-v">NEW MEDIA CONTENTS</span>
+                </div>
+                <div class="hero-meta-item">
+                  <span class="meta-k">STATUS</span>
+                  <span class="meta-v">YOUTUBE &amp; STREAM PREP</span>
+                </div>
+              </div>
+
+              <!-- Pure Monochrome White Typography 규원 + Outer Glow Only -->
+              <div class="hero-wordmark-wrap">
+                <img src="./assets/logo-gyuwon-chzzk.svg" alt="규원" class="hero-chzzk-logo" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. TICKER / CREDENTIALS STRIP -->
+      <section class="ticker-strip scroll-3d" data-scroll-reveal aria-label="핵심 자격증 및 키워드">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span class="ticker-item">GTQ 1급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">GTQi 1급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">컴퓨터그래픽스운용기능사</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">ITQ A등급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">바리스타 2급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">GTQ 2급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item ticker-item--ow">OW2 MASTER</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item ticker-item--val">VALORANT ASCENDANT 1</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item ticker-item--accent">ISTP</span>
+            <span class="ticker-sep">•</span>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span class="ticker-item">GTQ 1급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">GTQi 1급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">컴퓨터그래픽스운용기능사</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">ITQ A등급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">바리스타 2급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item">GTQ 2급</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item ticker-item--ow">OW2 MASTER</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item ticker-item--val">VALORANT ASCENDANT 1</span>
+            <span class="ticker-sep">•</span>
+            <span class="ticker-item ticker-item--accent">ISTP</span>
+            <span class="ticker-sep">•</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. INTRO STATEMENT -->
+      <section class="section-container intro-section scroll-3d" data-scroll-reveal>
+        <div class="intro-grid">
+          <div class="intro-heading-col">
+            <p class="micro-label">01 / NAMUWIKI OVERVIEW</p>
+            <h2 class="section-title-xl">Profile<span class="accent-dot">.</span></h2>
+          </div>
+
+          <div class="intro-statement-wrap glass-surface card-3d">
+            <div class="intro-symbol-row depth-layer-1">
+              <span class="sym-chip">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="6,4 16,10 6,16" fill="currentColor" stroke="none"/></svg>
+                유튜브 수익창출 경험
+              </span>
+              <span class="sym-chip">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l5 5-9 9H3v-5l9-9z"/></svg>
+                디자인 · 뉴미디어 전공
+              </span>
+              <span class="sym-chip">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="2.5"/></svg>
+                FPS 마스터 · 초월자
+              </span>
+            </div>
+            <p class="intro-statement depth-layer-1">
+              유튜브 크리에이터가 되고 싶은
+              <span class="accent-text">다재다능 소년 이규원.</span>
+              과거 직접 채널을 키워 수익창출까지 달성하며 꿈의 실현 가능성을 증명했고,
+              더 탄탄한 영상·디자인 직무 역량을 쌓아 새로운 방송과 유튜브 채널을 준비하고 있습니다.
+            </p>
+            <div class="intro-actions depth-layer-1">
+              <button class="btn-accent ui-btn" data-tab-target="wiki">
+                <span>나무위키 전체 문서 보기</span>
+                <span class="btn-sq btn-sq--light" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. FEATURED IDENTITY BENTO GRID (Full Liquid Glass 3D + Authentic Green OW2 & VAL) -->
+      <section class="section-container identity-section">
+        <div class="section-header-split scroll-3d" data-scroll-reveal>
+          <div>
+            <p class="micro-label">02 / CORE HIGHLIGHTS</p>
+            <h2 class="section-title-lg">Identity<span class="accent-dot">.</span></h2>
+          </div>
+          <div class="section-header-aside">
+            <p class="section-aside-text">
+              FPS 최상위권 실력, 디자인·미디어 전공 역량, 실제 유튜브 수익창출 경험, 그리고 하이엔드 게이밍·방송 셋업까지.
+            </p>
+            <button class="btn-primary ui-btn" data-tab-target="gear">
+              <span>장비 아카이브</span>
+              <span class="btn-sq btn-sq--accent" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Overwatch 2 (Authentic Vibrant Lime-Green Master Tier + 3D Emblem) -->
+          <article class="bento-card bento-card--ow glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <img src="./assets/game-ow2.svg" alt="" class="bento-bg-art" aria-hidden="true" />
+            <div class="bento-top depth-layer-1">
+              <span class="pill-tag pill-tag--ow">OVERWATCH 2</span>
+              <span class="pill-tag">ALL-ROUNDER</span>
+            </div>
+
+            <div class="bento-game-center depth-layer-2">
+              <div class="tier-3d-badge tier-3d-badge--ow">
+                <img src="./assets/tier-ow2-master.svg" alt="오버워치2 마스터 초록 3D 티어 엠블럼" />
+              </div>
+              <div class="bento-game-meta">
+                <span class="bento-big-rank rank-text--ow">MASTER</span>
+                <div class="bento-sub-ranks">
+                  <span>탱커 마스터 5</span>
+                  <span>딜러 마스터 5</span>
+                  <span>6대6 마스터</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-char-strip depth-layer-1">
+              <span class="mini-char"><img src="./assets/chars/winston.svg" alt="윈스턴" /><em>윈스턴</em></span>
+              <span class="mini-char"><img src="./assets/chars/orisa.svg" alt="오리사" /><em>오리사</em></span>
+              <span class="mini-char"><img src="./assets/chars/dva.svg" alt="디바" /><em>디바</em></span>
+              <span class="mini-char"><img src="./assets/chars/cassidy.svg" alt="캐서디" /><em>캐서디</em></span>
+              <span class="mini-char"><img src="./assets/chars/genji.svg" alt="겐지" /><em>겐지</em></span>
+              <span class="mini-char"><img src="./assets/chars/sojourn.svg" alt="소전" /><em>소전</em></span>
+            </div>
+
+            <div class="bento-bottom depth-layer-1">
+              <h3 class="bento-title">Overwatch 2 — 전 포지션 마스터</h3>
+              <p class="bento-desc">탱커·딜러·6대6 모두 마스터 티어를 유지하는 넓은 영웅 폭과 안정적 피지컬.</p>
+            </div>
+          </article>
+
+          <!-- Card 2: Valorant (Authentic Deep Emerald Ascendant Tier + 3D Emblem) -->
+          <article class="bento-card bento-card--val glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <img src="./assets/game-val.svg" alt="" class="bento-bg-art" aria-hidden="true" />
+            <div class="bento-top depth-layer-1">
+              <span class="pill-tag pill-tag--val">VALORANT</span>
+              <span class="pill-tag">S9 ACT 3</span>
+            </div>
+
+            <div class="bento-game-center depth-layer-2">
+              <div class="tier-3d-badge tier-3d-badge--val">
+                <img src="./assets/tier-val-ascendant.svg" alt="발로란트 초월자 1 3D 티어 엠블럼" />
+              </div>
+              <div class="bento-game-meta">
+                <span class="bento-big-rank rank-text--val">ASCENDANT 1</span>
+                <div class="bento-sub-ranks">
+                  <span>초월자 1</span>
+                  <span>DPI 1600 × IG 0.8</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mini-char-strip depth-layer-1">
+              <span class="mini-char"><img src="./assets/chars/phoenix.svg" alt="피닉스" /><em>피닉스</em></span>
+              <span class="mini-char"><img src="./assets/chars/jett.svg" alt="제트" /><em>제트</em></span>
+              <span class="mini-char"><img src="./assets/chars/iso.svg" alt="아이소" /><em>아이소</em></span>
+            </div>
+
+            <div class="bento-bottom depth-layer-1">
+              <h3 class="bento-title">Valorant — 타격대 초월자</h3>
+              <p class="bento-desc">과감한 엔트리와 교전 각을 주도하는 피닉스·제트·아이소 중심 플레이.</p>
+            </div>
+          </article>
+
+          <!-- Card 3: Design & Certificates -->
+          <article class="bento-card bento-card--craft glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="bento-top depth-layer-1">
+              <span class="pill-tag">CREDENTIALS</span>
+              <span class="pill-tag pill-tag--accent">06 CERTS</span>
+            </div>
+            <div class="bento-cert-grid depth-layer-2">
+              <div class="cert-pill"><img src="./assets/certs/ps.svg" alt="Photoshop" class="cert-sym" /><div><strong>GTQ 1급</strong><span>포토샵</span></div></div>
+              <div class="cert-pill"><img src="./assets/certs/ai.svg" alt="Illustrator" class="cert-sym" /><div><strong>GTQi 1급</strong><span>일러스트</span></div></div>
+              <div class="cert-pill"><img src="./assets/certs/cg.svg" alt="컴퓨터그래픽스" class="cert-sym" /><div><strong>컴그운용기능사</strong><span>국가기술</span></div></div>
+              <div class="cert-pill"><img src="./assets/certs/ps.svg" alt="Photoshop" class="cert-sym" /><div><strong>GTQ 2급</strong><span>그래픽</span></div></div>
+              <div class="cert-pill"><img src="./assets/certs/itq.svg" alt="ITQ" class="cert-sym" /><div><strong>ITQ A등급</strong><span>오피스</span></div></div>
+              <div class="cert-pill"><img src="./assets/certs/barista.svg" alt="바리스타" class="cert-sym" /><div><strong>바리스타 2급</strong><span>라이프</span></div></div>
+            </div>
+            <div class="bento-bottom depth-layer-1">
+              <h3 class="bento-title">다재다능한 제작 역량</h3>
+              <p class="bento-desc">썸네일·편집·채널 브랜딩까지 스스로 소화하는 디자인 전공 크리에이터.</p>
+            </div>
+          </article>
+
+          <!-- Card 4: Monetized Proof -->
+          <article class="bento-card bento-card--proof glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="bento-top depth-layer-1">
+              <span class="pill-tag">TRACK RECORD</span>
+              <span class="pill-tag pill-tag--accent">MONETIZED</span>
+            </div>
+            <div class="bento-proof-card depth-layer-2">
+              <div class="proof-badge-line">
+                <span class="proof-dot"></span>
+                <span>YOUTUBE PARTNER EXPERIENCE</span>
+              </div>
+              <p class="proof-quote">“꿈을 막연한 상상에 두지 않고, 직접 채널을 키워 수익창출까지 완주한 실전 경험”</p>
+            </div>
+            <div class="bento-bottom depth-layer-1">
+              <h3 class="bento-title">증명된 실행력, 그리고 다음 챕터</h3>
+              <p class="bento-desc">동아방송예술대 뉴미디어콘텐츠과 재학 중 · 방송 및 신규 유튜브 채널 준비 중.</p>
+            </div>
+          </article>
+
+          <!-- Card 5 (Full-Width): 3D Gear Teaser -->
+          <article class="bento-card bento-card--gear-teaser glass-surface card-3d scroll-3d" data-scroll-reveal data-tab-target="gear" tabindex="0" role="button" aria-label="3D 실루엣 장비 탭으로 이동">
+            <div class="bento-top depth-layer-1">
+              <span class="pill-tag">INTERACTIVE 3D DESK</span>
+              <span class="pill-tag pill-tag--accent">5 GEAR GROUPS ↗</span>
+            </div>
+
+            <div class="gear-teaser-preview depth-layer-2">
+              <img src="./assets/gear-audio.svg" alt="오디오 3D 실루엣" class="teaser-thumb" />
+              <img src="./assets/gear-monitors.svg" alt="듀얼 모니터 3D 실루엣" class="teaser-thumb" />
+              <img src="./assets/gear-keyboard.svg" alt="키보드 3D 실루엣" class="teaser-thumb" />
+              <img src="./assets/gear-mouse.svg" alt="마우스 3D 실루엣" class="teaser-thumb" />
+              <img src="./assets/gear-pc.svg" alt="본체 3D 실루엣" class="teaser-thumb" />
+            </div>
+
+            <div class="bento-bottom bento-bottom--split depth-layer-1">
+              <div>
+                <h3 class="bento-title">Desk Setup — 3D 실루엣 인터랙티브 장비 탭</h3>
+                <p class="bento-desc">Ryzen 7 9800X3D · RTX 5070 · Alienware 360Hz · Wooting 80HE · Beast X Mini · Shure SM7dB</p>
+              </div>
+              <span class="btn-accent ui-btn">
+                <span>장비 탭 열기</span>
+                <span class="btn-sq btn-sq--light" aria-hidden="true">→</span>
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05. CAPABILITIES LIQUID GLASS 3D CARD -->
+      <section class="section-container scroll-3d" data-scroll-reveal>
+        <div class="magenta-card glass-surface card-3d">
+          <div class="magenta-head">
+            <p class="micro-label micro-label--light">03 / CAPABILITIES &amp; GAMING</p>
+            <h2 class="section-title-lg section-title-lg--white">Capabilities<span class="accent-dot">.</span></h2>
+          </div>
+
+          <div class="magenta-body">
+            <div class="cap-nav" role="tablist" aria-label="역량 카테고리">
+              <button class="cap-item ui-btn is-active" data-cap="design" role="tab" aria-selected="true">
+                <span class="cap-dash">—</span> 그래픽 &amp; 디자인 자격
+              </button>
+              <button class="cap-item ui-btn" data-cap="multi" role="tab" aria-selected="false">
+                <span class="cap-dash">—</span> 멀티 역량 &amp; 전공
+              </button>
+              <button class="cap-item ui-btn" data-cap="ow2" role="tab" aria-selected="false">
+                <span class="cap-dash">—</span> 오버워치 2 (Master)
+              </button>
+              <button class="cap-item ui-btn" data-cap="val" role="tab" aria-selected="false">
+                <span class="cap-dash">—</span> 발로란트 (Ascendant 1)
+              </button>
+            </div>
+
+            <div class="cap-visual-box glass-inner depth-layer-2" id="capVisualBox"></div>
+            <div class="cap-detail-box depth-layer-1" id="capDetailBox"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. WIKI SUMMARY DARK LIQUID GLASS 3D PROFILE CARD -->
+      <section class="section-container scroll-3d" data-scroll-reveal>
+        <div class="dark-profile-card glass-surface card-3d">
+          <div class="dark-card-head">
+            <h2 class="dark-card-title">Small profile. Big trajectory<span class="accent-dot">.</span></h2>
+            <span class="micro-label micro-label--accent">04 / NAMUWIKI SUMMARY</span>
+          </div>
+
+          <div class="dark-card-grid">
+            <div class="dark-col dark-col--stats depth-layer-1">
+              <div class="stat-block">
+                <div class="stat-num">6<span class="accent-text">+</span></div>
+                <div class="stat-label">보유 자격증 (그래픽 · 오피스 · 바리스타)</div>
+              </div>
+              <div class="stat-block">
+                <div class="stat-num">360<span class="accent-text">Hz</span></div>
+                <div class="stat-label">Alienware AW2523HF 게이밍 환경</div>
+              </div>
+              <div class="stat-block">
+                <div class="stat-num">ISTP<span class="accent-text">.</span></div>
+                <div class="stat-label">실전 감각과 손재주를 겸비한 만능 재주꾼</div>
+              </div>
+            </div>
+
+            <div class="dark-col dark-col--polaroid depth-layer-2">
+              <figure class="polaroid-frame glass-inner">
+                <div class="polaroid-img-wrap">
+                  <img src="./assets/profile-photo.jpg" alt="이규원 프로필 사진" class="polaroid-img photo-graded" />
+                </div>
+                <figcaption class="polaroid-caption">
+                  <span>LEE GYUWON</span>
+                  <span>2005.07.29</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="dark-col dark-col--bio depth-layer-1">
+              <div class="bio-location">
+                <h3>Based in Yatap,<br />Bundang</h3>
+                <div class="bio-tag-row">
+                  <span class="mini-pill">대한민국</span>
+                  <span class="mini-pill">전주 이씨</span>
+                  <span class="mini-pill">무교</span>
+                </div>
+              </div>
+
+              <dl class="mini-wiki-dl">
+                <div class="mini-wiki-row">
+                  <dt>신체</dt>
+                  <dd>165cm / 52kg / A형 / 260mm</dd>
+                </div>
+                <div class="mini-wiki-row">
+                  <dt>가족</dt>
+                  <dd>부모님, 형 2명 (97년생, 99년생)</dd>
+                </div>
+                <div class="mini-wiki-row">
+                  <dt>학력</dt>
+                  <dd>
+                    분당아람고 커뮤니케이션디자인과(졸)<button class="fn-ref" data-fn="1" aria-label="각주 1 보기">[1]</button><br />
+                    동아방송예술대 뉴미디어콘텐츠과(재학)
+                  </dd>
+                </div>
+                <div class="mini-wiki-row">
+                  <dt>병역</dt>
+                  <dd>
+                    사회복무요원 소집대상<button class="fn-ref" data-fn="2" aria-label="각주 2 보기">[2]</button>
+                  </dd>
+                </div>
+              </dl>
+
+              <button class="btn-glass ui-btn" data-tab-target="wiki">
+                <span>나무위키 상세 프로필 전체 보기</span>
+                <span>→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. NARRATIVE & DREAM TIMELINE (5-Col 3D Liquid Glass Cards) -->
+      <section class="section-container journey-section" id="journey-section">
+        <div class="journey-head scroll-3d" data-scroll-reveal>
+          <p class="micro-label">05 / NARRATIVE &amp; DREAM</p>
+          <h2 class="section-title-lg">Journey<span class="accent-dot">.</span></h2>
+          <p class="journey-lead">
+            어릴 적부터 유튜브 크리에이터의 꿈을 품고, 단 한 번도 노선을 틀지 않은 채 걸어온 5단계 서사.
+          </p>
+        </div>
+
+        <div class="method-grid">
+          <article class="method-card method-card--1 glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="method-top depth-layer-1">
+              <span class="method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12,2 15,9 22,9.5 16.5,14 18.2,21 12,17.2 5.8,21 7.5,14 2,9.5 9,9"/></svg></span>
+              <span class="method-step">01 / ORIGIN</span>
+            </div>
+            <div class="depth-layer-2">
+              <h3 class="method-title">하나뿐인 꿈의 시작</h3>
+              <p class="method-desc">
+                어릴 적부터 유튜브 크리에이터가 되겠다는 목표를 세우고, 단 한 번도 진로의 방향을 바꾸지 않은 일관된 출발점.
+              </p>
+            </div>
+          </article>
+
+          <article class="method-card method-card--2 glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="method-top depth-layer-1">
+              <span class="method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6,4 20,12 6,20"/></svg></span>
+              <span class="method-step">02 / PROOF</span>
+            </div>
+            <div class="depth-layer-2">
+              <h3 class="method-title">유튜브 수익창출 달성</h3>
+              <p class="method-desc">
+                직접 유튜브 채널을 기획하고 성장시켜 수익창출 조건을 달성하며, 꿈을 현실로 끌어당기는 실행력을 증명.
+              </p>
+            </div>
+          </article>
+
+          <article class="method-card method-card--3 glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="method-top depth-layer-1">
+              <span class="method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg></span>
+              <span class="method-step">03 / FOUNDATION</span>
+            </div>
+            <div class="depth-layer-2">
+              <h3 class="method-title">분당아람고 1회 졸업</h3>
+              <p class="method-desc">
+                특성화고 커뮤니케이션디자인과<button class="fn-ref" data-fn="1" aria-label="각주 1 보기">[1]</button>에서 시각·디자인 기초를 다지고 GTQ·컴그운용기능사 등 6종 자격증을 취득.
+              </p>
+            </div>
+          </article>
+
+          <article class="method-card method-card--4 glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="method-top depth-layer-1">
+              <span class="method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="15" height="14" rx="2"/><polygon points="22,7 17,10.5 17,13.5 22,17"/></svg></span>
+              <span class="method-step">04 / EVOLUTION</span>
+            </div>
+            <div class="depth-layer-2">
+              <h3 class="method-title">뉴미디어 전공 심화</h3>
+              <p class="method-desc">
+                백석예술대 영상미디어학과를 거쳐 동아방송예술대 뉴미디어콘텐츠과에 재학하며 전문 제작 역량을 확장.
+              </p>
+            </div>
+          </article>
+
+          <article class="method-card method-card--5 glass-surface card-3d scroll-3d" data-scroll-reveal>
+            <div class="method-top depth-layer-1">
+              <span class="method-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2.5"/><path d="M7.5 16.5a6.5 6.5 0 0 1 0-9m9 0a6.5 6.5 0 0 1 0 9"/><path d="M4.5 19.5a10.5 10.5 0 0 1 0-15m15 0a10.5 10.5 0 0 1 0 15"/></svg></span>
+              <span class="method-step">05 / NEXT CHAPTER</span>
+            </div>
+            <div class="depth-layer-2">
+              <h3 class="method-title">방송 &amp; 채널 리브랜딩</h3>
+              <p class="method-desc">
+                하이엔드 PC·오디오 세팅과 탄탄한 실력을 바탕으로, 본격적인 라이브 방송과 새로운 유튜브 채널을 준비 중.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         TAB 2: GEAR (True 3D Desk Camera Rig + Liquid Glass Hover)
+         ========================================================= -->
+    <div class="tab-panel" id="tab-gear" data-tab-panel="gear">
+      <section class="section-container gear-page-section">
+        <div class="gear-header scroll-3d" data-scroll-reveal>
+          <div>
+            <p class="micro-label micro-label--accent">INTERACTIVE 3D STUDIO DESK · HOVER TO REVEAL LIQUID GLASS</p>
+            <h1 class="section-title-xl">Gear<span class="accent-dot">.</span></h1>
+          </div>
+          <div class="gear-header-aside">
+            <p class="section-aside-text">
+              실제 책상 공간 위에 입체 배치된 3D 실루엣에 포인터를 올리면 장비가 완전한 3D 실루엣으로 깨어나며, 우측에 리퀴드 글래스 스펙 박스가 나타납니다.
+            </p>
+            <div class="gear-filter-bar" role="group" aria-label="장비 카테고리 필터">
+              <button class="filter-pill ui-btn is-active" data-gear-filter="all">ALL SETUP</button>
+              <button class="filter-pill ui-btn" data-gear-filter="pc">01 PC TOWER</button>
+              <button class="filter-pill ui-btn" data-gear-filter="monitors">02 DISPLAY</button>
+              <button class="filter-pill ui-btn" data-gear-filter="keyboard">03 KEYBOARD</button>
+              <button class="filter-pill ui-btn" data-gear-filter="mouse">04 MOUSE &amp; SENS</button>
+              <button class="filter-pill ui-btn" data-gear-filter="audio">05 AUDIO</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- True 3D Interactive Studio Desk Chamber -->
+        <div class="gear-stage-shell glass-surface scroll-3d" data-scroll-reveal id="gearStageShell">
+          <div class="gear-stage-topbar">
+            <div class="stage-status">
+              <span class="status-pulse"></span>
+              <span>GYUWON 3D STUDIO DESK // REALISTIC PERSPECTIVE &amp; AE MICRO-DOTS</span>
+            </div>
+            <div class="stage-controls">
+              <span class="stage-hint" id="stageHint">장비 실루엣에 포인터를 올려보세요</span>
+              <button class="stage-reset-btn ui-btn" id="stageResetBtn" hidden>고정 해제 ✕</button>
+            </div>
+          </div>
+
+          <div class="desk-stage-viewport" id="deskCanvas">
+            <!-- After Effects Micro-Dot & Volumetric Magenta Gradient Backdrop -->
+            <div class="desk-ae-dots" aria-hidden="true"></div>
+            <div class="desk-volumetric-glow" aria-hidden="true"></div>
+
+            <!-- Interactive 3D Camera Orbit Rig (Rotates smoothly in 3D with mouse!) -->
+            <div class="desk-3d-rig" id="desk3dRig">
+              <!-- Back Studio Acoustic Wall & Under-Desk Magenta LED Wash -->
+              <div class="desk-back-wall" aria-hidden="true">
+                <div class="wall-led-strip"></div>
+              </div>
+
+              <!-- Real 3D Perspective Desk Tabletop Slab, Front Bevel & Steel Legs -->
+              <div class="desk-3d-table" aria-hidden="true">
+                <div class="desk-tabletop"></div>
+                <div class="desk-front-edge"></div>
+                <div class="desk-leg desk-leg--left"></div>
+                <div class="desk-leg desk-leg--right"></div>
+                <div class="desk-under-glow"></div>
+              </div>
+
+              <!-- 05. Audio Chain: Left Desk Clamp (RODE PSA1+ & SHURE SM7dB + Audient iD14 MK2) -->
+              <button class="gear-node gear-node--audio" data-gear-id="audio" aria-label="오디오 세팅 보기">
+                <div class="gear-img-wrap">
+                  <img src="./assets/gear-audio.svg" alt="SHURE SM7dB, RODE PSA1+, Audient iD14 MK2 3D 실루엣" />
+                </div>
+                <span class="gear-hotspot">
+                  <span class="hotspot-dot"></span>
+                  <span class="hotspot-label">05 AUDIO</span>
+                </span>
+              </button>
+
+              <!-- 02. Dual Monitors: Back Center on Desk -->
+              <button class="gear-node gear-node--monitors" data-gear-id="monitors" aria-label="모니터 세팅 보기">
+                <div class="gear-img-wrap">
+                  <img src="./assets/gear-monitors.svg" alt="DELL ALIENWARE 2523HF 및 BENQ XL2411K 듀얼 모니터 3D 실루엣" />
+                </div>
+                <span class="gear-hotspot">
+                  <span class="hotspot-dot"></span>
+                  <span class="hotspot-label">02 DISPLAY</span>
+                </span>
+              </button>
+
+              <!-- 01. PC Tower: Right Desk Edge (ZALMAN N30 Panoramic Fish-Tank) -->
+              <button class="gear-node gear-node--pc" data-gear-id="pc" aria-label="본체 세팅 보기">
+                <div class="gear-img-wrap">
+                  <img src="./assets/gear-pc.svg" alt="ZALMAN N30 140 PLUS 본체 3D 실루엣" />
+                </div>
+                <span class="gear-hotspot">
+                  <span class="hotspot-dot"></span>
+                  <span class="hotspot-label">01 PC TOWER</span>
+                </span>
+              </button>
+
+              <!-- 03. Keyboard: Front Center on Desk (WOOTING 80HE) -->
+              <button class="gear-node gear-node--keyboard" data-gear-id="keyboard" aria-label="키보드 세팅 보기">
+                <div class="gear-img-wrap">
+                  <img src="./assets/gear-keyboard.svg" alt="WOOTING 80HE 키보드 3D 실루엣" />
+                </div>
+                <span class="gear-hotspot">
+                  <span class="hotspot-dot"></span>
+                  <span class="hotspot-label">03 KEYBOARD</span>
+                </span>
+              </button>
+
+              <!-- 04. Mouse + Glass Pad: Front Right on Desk (WLMOUSE BEAST X MINI + WALLHACK SP-004) -->
+              <button class="gear-node gear-node--mouse" data-gear-id="mouse" aria-label="마우스 및 감도 세팅 보기">
+                <div class="gear-img-wrap">
+                  <img src="./assets/gear-mouse.svg" alt="WLMOUSE BEAST X MINI 및 WALLHACK SP-004 3D 실루엣" />
+                </div>
+                <span class="gear-hotspot">
+                  <span class="hotspot-dot"></span>
+                  <span class="hotspot-label">04 MOUSE</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Top-Most Liquid Glass Floating Spec Card Layer (Never Clipped, Always Above Everything, Zero Scroll!) -->
+          <aside class="liquid-glass-card" id="gearLiquidCard" aria-live="polite" aria-hidden="true"></aside>
+        </div>
+
+        <!-- Synchronized Full Spec Sheet Cards Below Stage (Zero Emojis -> 3D Thumbs) -->
+        <div class="spec-grid-head scroll-3d" data-scroll-reveal>
+          <p class="micro-label">FULL HARDWARE MANIFEST · SYNCED WITH 3D DESK</p>
+          <h2 class="section-title-md">전체 장비 리스트<span class="accent-dot">.</span></h2>
+        </div>
+        <div class="spec-cards-grid" id="specCardsGrid"></div>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         TAB 3: WIKI (Full Liquid Glass 3D + Single-Line Pill Profile)
+         ========================================================= -->
+    <div class="tab-panel" id="tab-wiki" data-tab-panel="wiki">
+      <section class="section-container wiki-page-section">
+        <div class="wiki-top-banner scroll-3d" data-scroll-reveal>
+          <div>
+            <p class="micro-label micro-label--accent">NAMUWIKI ARCHIVE EDITION · LAST UPDATED 2026.12</p>
+            <h1 class="section-title-xl">이규원<span class="accent-dot">.</span></h1>
+            <div class="wiki-categories">
+              <span class="wiki-cat-label">분류</span>
+              <span class="wiki-cat-chip">대한민국의 크리에이터 지망생</span>
+              <span class="wiki-cat-chip">분당아람고 1회 졸업생</span>
+              <span class="wiki-cat-chip">동아방송예술대학교 재학생</span>
+              <span class="wiki-cat-chip">전주 이씨</span>
+              <span class="wiki-cat-chip">ISTP</span>
+            </div>
+          </div>
+          <button class="btn-primary ui-btn" data-tab-target="gear">
+            <span>3D 장비 셋업 보기</span>
+            <span class="btn-sq btn-sq--accent" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="wiki-layout">
+          <!-- Left Main Wiki Document Body -->
+          <div class="wiki-main">
+            <!-- Table of Contents -->
+            <nav class="wiki-toc glass-surface card-3d scroll-3d" data-scroll-reveal aria-label="문서 목차">
+              <div class="wiki-toc-title">목차 · TABLE OF CONTENTS</div>
+              <ol class="wiki-toc-list">
+                <li><a href="#wiki-s1"><span>1.</span> 개요</a></li>
+                <li><a href="#wiki-s2"><span>2.</span> 서사 및 꿈</a></li>
+                <li><a href="#wiki-s3"><span>3.</span> 보유 자격증 및 역량</a></li>
+                <li><a href="#wiki-s4"><span>4.</span> 게임 실력 (3D 티어 &amp; 모스트)</a></li>
+                <li><a href="#wiki-s5"><span>5.</span> 사용 장비 요약</a></li>
+                <li><a href="#wiki-footnotes"><span>6.</span> 각주</a></li>
+              </ol>
+            </nav>
+
+            <!-- 1. 개요 -->
+            <article class="wiki-section glass-surface card-3d scroll-3d" data-scroll-reveal id="wiki-s1">
+              <button class="wiki-sec-toggle ui-btn" aria-expanded="true">
+                <span class="wiki-sec-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="6.5" r="3.2"/><path d="M4 16.5c0-3.2 2.7-5 6-5s6 1.8 6 5"/></svg></span>
+                <span class="wiki-sec-num">1.</span>
+                <span class="wiki-sec-title">개요</span>
+                <span class="wiki-toggle-icon">−</span>
+              </button>
+              <div class="wiki-sec-body">
+                <blockquote class="wiki-quote">
+                  “유튜브 크리에이터가 되고 싶은 다재다능 소년 이규원”
+                </blockquote>
+                <p>
+                  대한민국 경기도 성남시 분당구 야탑동에 거주하는 2005년생 크리에이터 지망생이자 동아방송예술대학교 뉴미디어콘텐츠과 재학생이다.
+                  어릴 적부터 유튜브 크리에이터라는 하나의 목표를 세운 뒤 단 한 번도 진로의 노선을 틀지 않고, 디자인·영상 전공과 다수의 자격증 취득, 실전 채널 운영 경험을 차곡차곡 쌓아오고 있다.
+                </p>
+                <div class="wiki-highlight-strip">
+                  <div class="wh-pill"><span>BASE</span><strong>분당구 야탑동</strong></div>
+                  <div class="wh-pill"><span>MAJOR</span><strong>뉴미디어콘텐츠과</strong></div>
+                  <div class="wh-pill"><span>DREAM</span><strong>유튜브 크리에이터</strong></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. 서사 및 꿈 -->
+            <article class="wiki-section glass-surface card-3d scroll-3d" data-scroll-reveal id="wiki-s2">
+              <button class="wiki-sec-toggle ui-btn" aria-expanded="true">
+                <span class="wiki-sec-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 14l4.5-4.5 3.5 3.5L17 7"/><polyline points="12.5,7 17,7 17,11.5"/></svg></span>
+                <span class="wiki-sec-num">2.</span>
+                <span class="wiki-sec-title">서사 및 꿈</span>
+                <span class="wiki-toggle-icon">−</span>
+              </button>
+              <div class="wiki-sec-body">
+                <div class="wiki-story-grid">
+                  <div class="wiki-story-card">
+                    <div class="ws-badge">01</div>
+                    <div>
+                      <strong>한 우물 여정</strong>
+                      <p>어릴 적부터 유튜브 크리에이터의 꿈을 품고, 단 한 번도 다른 길로 선회하지 않은 채 오로지 한 길을 걸어왔다.</p>
+                    </div>
+                  </div>
+                  <div class="wiki-story-card">
+                    <div class="ws-badge">02</div>
+                    <div>
+                      <strong>유튜브 수익창출 경험</strong>
+                      <p>과거 직접 유튜브 채널을 성장시켜 수익창출 조건을 달성함으로써, 단순한 동경이 아닌 실제 구현 능력과 실현도를 입증했다.</p>
+                    </div>
+                  </div>
+                  <div class="wiki-story-card">
+                    <div class="ws-badge">03</div>
+                    <div>
+                      <strong>전문성 강화를 위한 진학</strong>
+                      <p>분당아람고등학교 커뮤니케이션디자인과<button class="fn-ref" data-fn="1">[1]</button> 졸업 후 백석예술대 영상미디어학과를 거쳐, 현재 동아방송예술대학교 뉴미디어콘텐츠과에서 직무 역량을 심화 중이다.</p>
+                    </div>
+                  </div>
+                  <div class="wiki-story-card">
+                    <div class="ws-badge">04</div>
+                    <div>
+                      <strong>방송 &amp; 유튜브 리브랜딩 준비</strong>
+                      <p>하이엔드 게이밍·방송 장비 세팅을 기반으로 본격적인 라이브 방송과 새로운 유튜브 채널을 준비하고 있다.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. 보유 자격증 및 역량 (Designed 3D Visual Credential Cards with Custom Symbols!) -->
+            <article class="wiki-section glass-surface card-3d scroll-3d" data-scroll-reveal id="wiki-s3">
+              <button class="wiki-sec-toggle ui-btn" aria-expanded="true">
+                <span class="wiki-sec-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="14" height="10" rx="2"/><path d="M7 17l3-2 3 2"/></svg></span>
+                <span class="wiki-sec-num">3.</span>
+                <span class="wiki-sec-title">보유 자격증 및 역량</span>
+                <span class="wiki-toggle-icon">−</span>
+              </button>
+              <div class="wiki-sec-body">
+                <p class="wiki-cert-intro">그래픽 디자인·오피스 실무부터 바리스타까지 총 6종의 자격을 보유하여 썸네일·채널 아트·기획 문서 제작을 스스로 소화합니다.</p>
+                <div class="wiki-cert-cards">
+                  <div class="wc-card glass-inner card-3d">
+                    <img src="./assets/certs/ps.svg" alt="Photoshop" class="wc-icon" />
+                    <div class="wc-info">
+                      <div class="wc-head"><strong>GTQ 1급</strong><span class="wc-tag wc-tag--ps">PHOTOSHOP</span></div>
+                      <p>유튜브 썸네일 · 고해상도 이미지 합성 및 리터칭</p>
+                    </div>
+                  </div>
+                  <div class="wc-card glass-inner card-3d">
+                    <img src="./assets/certs/ai.svg" alt="Illustrator" class="wc-icon" />
+                    <div class="wc-info">
+                      <div class="wc-head"><strong>GTQi 1급</strong><span class="wc-tag wc-tag--ai">ILLUSTRATOR</span></div>
+                      <p>채널 로고 · 벡터 심볼 · 브랜딩 그래픽 제작</p>
+                    </div>
+                  </div>
+                  <div class="wc-card glass-inner card-3d">
+                    <img src="./assets/certs/cg.svg" alt="컴퓨터그래픽스운용기능사" class="wc-icon" />
+                    <div class="wc-info">
+                      <div class="wc-head"><strong>컴퓨터그래픽스운용기능사</strong><span class="wc-tag wc-tag--cg">국가기술자격</span></div>
+                      <p>시각 디자인 기획 · 레이아웃 및 인쇄·디지털 실무</p>
+                    </div>
+                  </div>
+                  <div class="wc-card glass-inner card-3d">
+                    <img src="./assets/certs/ps.svg" alt="Photoshop 2급" class="wc-icon" />
+                    <div class="wc-info">
+                      <div class="wc-head"><strong>GTQ 2급</strong><span class="wc-tag wc-tag--ps">GRAPHICS</span></div>
+                      <p>그래픽 툴 기초 운용 및 빠른 시안 제작</p>
+                    </div>
+                  </div>
+                  <div class="wc-card glass-inner card-3d">
+                    <img src="./assets/certs/itq.svg" alt="ITQ A등급" class="wc-icon" />
+                    <div class="wc-info">
+                      <div class="wc-head"><strong>ITQ A등급</strong><span class="wc-tag wc-tag--itq">OFFICE</span></div>
+                      <p>콘텐츠 기획서 · 문서화 및 데이터 정리 역량</p>
+                    </div>
+                  </div>
+                  <div class="wc-card glass-inner card-3d">
+                    <img src="./assets/certs/barista.svg" alt="바리스타 2급" class="wc-icon" />
+                    <div class="wc-info">
+                      <div class="wc-head"><strong>바리스타 2급</strong><span class="wc-tag wc-tag--barista">LIFESTYLE</span></div>
+                      <p>다방면에 관심을 두고 파고드는 ISTP 특유의 손재주</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. 게임 실력 (Independent 3D Tilting Game Cards + Game Logos & Key Art!) -->
+            <article class="wiki-section glass-surface scroll-3d" data-scroll-reveal id="wiki-s4">
+              <button class="wiki-sec-toggle ui-btn" aria-expanded="true">
+                <span class="wiki-sec-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="6" width="15" height="9" rx="4"/><path d="M6.5 10.5h3M8 9v3"/><circle cx="13.5" cy="9.5" r="0.8" fill="currentColor"/><circle cx="15" cy="11.2" r="0.8" fill="currentColor"/></svg></span>
+                <span class="wiki-sec-num">4.</span>
+                <span class="wiki-sec-title">게임 실력</span>
+                <span class="wiki-toggle-icon">−</span>
+              </button>
+              <div class="wiki-sec-body">
+                <div class="wiki-game-showcase">
+                  <!-- Overwatch 2 Authentic Lime-Green Master Card (Independent 3D Tilt!) -->
+                  <div class="wiki-game-card wiki-game-card--ow glass-surface card-3d">
+                    <div class="wiki-game-banner">
+                      <img src="./assets/game-ow2.svg" alt="오버워치 2 배경" class="wiki-game-bg" />
+                      <div class="wiki-game-banner-content depth-layer-2">
+                        <div class="wiki-tier-3d-wrap">
+                          <img src="./assets/tier-ow2-master.svg" alt="오버워치 2 마스터 초록 3D 엠블럼" class="wiki-tier-3d-img" />
+                        </div>
+                        <div>
+                          <span class="game-eyebrow game-eyebrow--ow">OVERWATCH 2</span>
+                          <h3 class="game-tier-heading game-tier-heading--ow">MASTER</h3>
+                          <p class="game-tier-sub">탱커 마스터 5 · 딜러 마스터 5 · 6대6 마스터</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="wiki-game-body">
+                      <div class="wiki-game-meta-line">
+                        <span>인게임 감도</span>
+                        <strong>DPI 1600 × IG 10.5 (eDPI 16,800)</strong>
+                      </div>
+                      <div class="wiki-chars-label">MOST HEROES (6)</div>
+                      <div class="wiki-char-grid">
+                        <div class="wiki-char-item"><img src="./assets/chars/winston.svg" alt="윈스턴" /><span>윈스턴</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/orisa.svg" alt="오리사" /><span>오리사</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/dva.svg" alt="디바" /><span>디바</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/cassidy.svg" alt="캐서디" /><span>캐서디</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/genji.svg" alt="겐지" /><span>겐지</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/sojourn.svg" alt="소전" /><span>소전</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Valorant Authentic Emerald Ascendant Card (Independent 3D Tilt!) -->
+                  <div class="wiki-game-card wiki-game-card--val glass-surface card-3d">
+                    <div class="wiki-game-banner">
+                      <img src="./assets/game-val.svg" alt="발로란트 배경" class="wiki-game-bg" />
+                      <div class="wiki-game-banner-content depth-layer-2">
+                        <div class="wiki-tier-3d-wrap">
+                          <img src="./assets/tier-val-ascendant.svg" alt="발로란트 초월자 1 3D 엠블럼" class="wiki-tier-3d-img" />
+                        </div>
+                        <div>
+                          <span class="game-eyebrow game-eyebrow--val">VALORANT</span>
+                          <h3 class="game-tier-heading game-tier-heading--val">ASCENDANT 1</h3>
+                          <p class="game-tier-sub">시즌 9 액트 3 초월자 1</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="wiki-game-body">
+                      <div class="wiki-game-meta-line">
+                        <span>인게임 감도</span>
+                        <strong>DPI 1600 × IG 0.8 (eDPI 1,280)</strong>
+                      </div>
+                      <div class="wiki-chars-label">MOST AGENTS (3)</div>
+                      <div class="wiki-char-grid wiki-char-grid--3">
+                        <div class="wiki-char-item"><img src="./assets/chars/phoenix.svg" alt="피닉스" /><span>피닉스</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/jett.svg" alt="제트" /><span>제트</span></div>
+                        <div class="wiki-char-item"><img src="./assets/chars/iso.svg" alt="아이소" /><span>아이소</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. 사용 장비 요약 -->
+            <article class="wiki-section glass-surface card-3d scroll-3d" data-scroll-reveal id="wiki-s5">
+              <button class="wiki-sec-toggle ui-btn" aria-expanded="true">
+                <span class="wiki-sec-icon" aria-hidden="true"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="3.5" width="15" height="10" rx="2"/><line x1="7" y1="16.5" x2="13" y2="16.5"/><line x1="10" y1="13.5" x2="10" y2="16.5"/></svg></span>
+                <span class="wiki-sec-num">5.</span>
+                <span class="wiki-sec-title">사용 장비 요약</span>
+                <span class="wiki-toggle-icon">−</span>
+              </button>
+              <div class="wiki-sec-body">
+                <div class="wiki-mini-gear-strip">
+                  <div class="wmg-item"><img src="./assets/gear-pc.svg" alt="본체" /><span>9800X3D · 5070</span></div>
+                  <div class="wmg-item"><img src="./assets/gear-monitors.svg" alt="모니터" /><span>360Hz · 144Hz</span></div>
+                  <div class="wmg-item"><img src="./assets/gear-keyboard.svg" alt="키보드" /><span>Wooting 80HE</span></div>
+                  <div class="wmg-item"><img src="./assets/gear-mouse.svg" alt="마우스" /><span>Beast X Mini</span></div>
+                  <div class="wmg-item"><img src="./assets/gear-audio.svg" alt="오디오" /><span>Shure SM7dB</span></div>
+                </div>
+                <p class="wiki-gear-lead">
+                  AMD Ryzen 7 9800X3D + RTX 5070 기반 본체, Alienware 360Hz 듀얼 모니터, Wooting 80HE, WLMOUSE BEAST X MINI + Wallhack SP-004 하츠네 미쿠 글래스 패드, Shure SM7dB + Audient iD14 MK2 방송 오디오 체인을 사용 중이다.
+                </p>
+                <button class="btn-accent ui-btn" data-tab-target="gear">
+                  <span>3D 데스크 셋업에서 자세히 보기</span>
+                  <span class="btn-sq btn-sq--light">→</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 6. 각주 -->
+            <article class="wiki-section glass-surface card-3d scroll-3d wiki-footnotes-box" data-scroll-reveal id="wiki-footnotes">
+              <div class="wiki-fn-heading">6. 각주</div>
+              <ol class="wiki-fn-list">
+                <li id="fn-item-1">
+                  <span class="fn-badge">[1]</span>
+                  구 성남금융고등학교. 입학할 당시에는 성남금융고였지만, 2023년(고3) 교명이 변경되면서 <strong>분당아람고등학교 제1회 졸업생</strong>이 되었다.
+                </li>
+                <li id="fn-item-2">
+                  <span class="fn-badge">[2]</span>
+                  군사교육소집제외대상
+                </li>
+              </ol>
+            </article>
+          </div>
+
+          <!-- Right Profile Card: Entire Card Scrolls Smoothly + Uncropped 1:1 Photo + Single-Line Rows -->
+          <aside class="wiki-infobox-wrap" aria-label="이규원 프로필 인포박스">
+            <div class="wiki-infobox glass-surface card-3d">
+              <div class="infobox-scroll-body">
+                <div class="infobox-top-cap">
+                  <div class="infobox-top-meta">
+                    <span class="status-pulse"></span>
+                    <span>PROFILE CARD // 2005</span>
+                  </div>
+                  <div class="infobox-identity">
+                    <span class="infobox-name">이규원</span>
+                    <span class="infobox-en">LEE GYUWON</span>
+                  </div>
+                </div>
+
+                <div class="infobox-photo-frame">
+                  <img src="./assets/profile-photo.jpg" alt="이규원 프로필 사진" class="infobox-photo photo-graded" />
+                </div>
+
+                <div class="infobox-rows">
+                  <div class="infobox-row">
+                    <span class="ib-pill">생년월일</span>
+                    <span class="ib-v">2005년 07월 29일</span>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">출생지</span>
+                    <span class="ib-v">성남시 수정구 정다운산부인과</span>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">거주지</span>
+                    <span class="ib-v">경기도 성남시 분당구 야탑동</span>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">국적·본관</span>
+                    <span class="ib-v">대한민국 · 전주 이씨</span>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">신체</span>
+                    <span class="ib-v">165cm · 52kg · A형 · 260mm</span>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">가족</span>
+                    <span class="ib-v">부모님, 형 2명 (97년생 · 99년생)</span>
+                  </div>
+                  <div class="infobox-row infobox-row--edu">
+                    <span class="ib-pill">학력</span>
+                    <div class="ib-edu-list">
+                      <span class="ib-edu-line">성남중앙초등학교 (졸업)</span>
+                      <span class="ib-edu-line">성남중학교 (졸업)</span>
+                      <span class="ib-edu-line">분당아람고등학교 커뮤니케이션디자인과 (졸업)<button class="fn-ref" data-fn="1">[1]</button></span>
+                      <span class="ib-edu-line">백석예술대학교 영상학부 영상미디어학과 (제적)</span>
+                      <span class="ib-edu-line">동아방송예술대학교 뉴미디어콘텐츠과 (재학)</span>
+                    </div>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">병역</span>
+                    <span class="ib-v">사회복무요원 소집대상<button class="fn-ref" data-fn="2">[2]</button></span>
+                  </div>
+                  <div class="infobox-row">
+                    <span class="ib-pill">종교·MBTI</span>
+                    <span class="ib-v">무교 · ISTP</span>
+                  </div>
+                </div>
+
+                <div class="infobox-bottom-cap">
+                  <span>GYUWON WIKI ARCHIVE</span>
+                  <span>VER. 2026</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Floating 3D Animated Namuwiki Footnote Tooltip -->
+  <div class="fn-tooltip glass-surface" id="fnTooltip" role="tooltip" aria-hidden="true">
+    <div class="fn-tooltip-head" id="fnTooltipHead"></div>
+    <div class="fn-tooltip-body" id="fnTooltipBody"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer scroll-3d" data-scroll-reveal>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">규원 ARCHIVE</span>
+        <span class="footer-tagline">유튜브 크리에이터가 되고 싶은 다재다능 소년 이규원</span>
+      </div>
+      <div class="footer-right">
+        <button class="footer-link ui-btn" data-tab-target="overview">Overview</button>
+        <button class="footer-link ui-btn" data-tab-target="gear">Gear (3D)</button>
+        <button class="footer-link ui-btn" data-tab-target="wiki">Wiki</button>
+        <span class="footer-copy">© 2026 Lee Gyuwon</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
