@@ -3168,51 +3168,71 @@ a {
 
 /* Interactive Namuwiki Footnotes (3D Flip-In & 3D Flip-Out Animations!) */
 .fn-ref {
-  display: inline-block;
-  font-size: 0.74em;
+  position: relative;
+  z-index: 35;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.76em;
   font-weight: 800;
   color: var(--accent-bright);
   vertical-align: super;
-  margin-left: 2px;
-  padding: 1px 4px;
+  margin-left: 3px;
+  padding: 2px 5px;
   border-radius: 5px;
+  cursor: pointer;
+  pointer-events: auto;
   transition:
-    transform 0.45s var(--ease-expo),
-    background 0.35s var(--ease-expo),
-    color 0.35s var(--ease-expo),
-    box-shadow 0.45s var(--ease-expo);
+    transform 0.35s var(--ease-expo),
+    background 0.28s var(--ease-expo),
+    color 0.28s var(--ease-expo),
+    box-shadow 0.35s var(--ease-expo);
 }
 
-.fn-ref:hover {
+.fn-ref:hover,
+.fn-ref:focus-visible {
   background: linear-gradient(135deg, var(--accent), var(--accent-deep));
   color: #FFFFFF;
-  transform: perspective(400px) translateY(-2px) scale(1.2) rotateX(12deg);
-  box-shadow: 0 6px 16px rgba(255, 46, 159, 0.55);
+  transform: scale(1.12);
+  box-shadow: 0 6px 16px rgba(255, 46, 159, 0.58);
+  outline: none;
 }
 
 .fn-tooltip {
-  position: fixed;
-  z-index: 1000;
-  max-width: 330px;
+  position: fixed !important;
+  z-index: 99999 !important;
+  isolation: isolate;
+  width: max-content;
+  min-width: 190px;
+  max-width: min(330px, calc(100vw - 24px));
   color: #FFFFFF;
   border-radius: 18px;
   padding: 15px 17px;
   pointer-events: none;
-  border-color: rgba(255, 120, 200, 0.58);
+  border-color: rgba(255, 120, 200, 0.68);
+  background: linear-gradient(
+    145deg,
+    rgba(36, 22, 48, 0.94) 0%,
+    rgba(16, 14, 26, 0.96) 100%
+  );
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.82),
+    0 0 28px rgba(255, 46, 159, 0.28),
+    inset 0 1px 1px rgba(255, 255, 255, 0.34);
   opacity: 0;
   visibility: hidden;
   transform-origin: center bottom;
-  transform: perspective(900px) rotateX(-24deg) translateY(14px) scale(0.88);
+  transform: perspective(900px) rotateX(-22deg) translate3d(0, 12px, 120px) scale(0.9);
   transition:
-    opacity 0.45s var(--ease-expo),
-    transform 0.58s var(--ease-expo),
-    visibility 0.45s ease;
+    opacity 0.34s var(--ease-expo),
+    transform 0.44s var(--ease-expo),
+    visibility 0.34s ease;
 }
 
 .fn-tooltip.is-open {
-  opacity: 1;
-  visibility: visible;
-  transform: perspective(900px) rotateX(0deg) translateY(0) scale(1);
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: perspective(900px) rotateX(0deg) translate3d(0, 0, 120px) scale(1);
 }
 
 .fn-tooltip-head {
@@ -5131,6 +5151,9 @@ a {
         panel.style.setProperty("--g-op", "0.98");
 
         if (panel.classList.contains("card-3d")) {
+          if (isInfobox && e.target.closest(".fn-ref")) {
+            return;
+          }
           // If cursor is currently on a nested child 3D card/box inside this outer panel (except infobox), let inner tilt cleanly without fighting
           const nestedTarget = e.target.closest(".wiki-game-card, .wc-card");
           if (nestedTarget && nestedTarget !== panel && panel.contains(nestedTarget)) {
@@ -5177,6 +5200,14 @@ a {
 
       box.addEventListener("mousemove", (e) => {
         // NEVER stopPropagation — pointer FX & parent cards stay 100% responsive!
+        // If hovering a footnote button inside this box (e.g. [1]/[2] in Wiki infobox), stabilize tilt so hit-test never jitters!
+        if (e.target.closest(".fn-ref")) {
+          box.style.transition = "transform 0.2s ease-out";
+          box.style.transform = "scale(1.01)";
+          active3DElements.add(box);
+          return;
+        }
+
         // If hovering a deeper micro-3d child inside this box (e.g. .ib-pill inside .infobox-row), let the deepest child take priority
         const deeperMicro = e.target.closest(".micro-3d");
         if (deeperMicro && deeperMicro !== box && box.contains(deeperMicro)) {
@@ -5735,52 +5766,148 @@ a {
     const tooltip = document.getElementById("fnTooltip");
     const tipHead = document.getElementById("fnTooltipHead");
     const tipBody = document.getElementById("fnTooltipBody");
+    let activeRef = null;
+    let hideTimer = null;
 
-    function showTooltip(btn) {
-      const id = btn.dataset.fn;
-      const data = FOOTNOTES[id];
-      if (!data || !tooltip) return;
+    if (tooltip && tooltip.parentElement !== document.body) {
+      document.body.appendChild(tooltip);
+    }
 
-      tipHead.textContent = data.title;
-      tipBody.textContent = data.body;
-
+    function positionTooltip(btn) {
+      if (!tooltip || !btn) return;
       const rect = btn.getBoundingClientRect();
-      const tipW = Math.min(330, window.innerWidth - 24);
+      const tipW = Math.min(tooltip.offsetWidth || 280, window.innerWidth - 24);
+      const tipH = tooltip.offsetHeight || 88;
+
       let left = rect.left + rect.width / 2 - tipW / 2;
       left = Math.max(12, Math.min(left, window.innerWidth - tipW - 12));
 
-      const tipH = tooltip.offsetHeight || 96;
       let top = rect.top - tipH - 12;
       if (top < 78) {
         top = rect.bottom + 12;
       }
-      tooltip.style.left = `${left}px`;
-      tooltip.style.top = `${top}px`;
-      tooltip.setAttribute("aria-hidden", "false");
-      tooltip.classList.add("is-open");
+      if (top + tipH > window.innerHeight - 12) {
+        top = Math.max(78, window.innerHeight - tipH - 12);
+      }
+
+      tooltip.style.left = `${Math.round(left)}px`;
+      tooltip.style.top = `${Math.round(top)}px`;
     }
 
-    function hideTooltip() {
+    function showTooltip(btn) {
+      if (!btn || !tooltip) return;
+      const id = btn.dataset.fn;
+      const data = FOOTNOTES[id];
+      if (!data) return;
+
+      if (hideTimer) {
+        clearTimeout(hideTimer);
+        hideTimer = null;
+      }
+
+      activeRef = btn;
+      tipHead.textContent = data.title;
+      tipBody.textContent = data.body;
+
+      positionTooltip(btn);
+      tooltip.setAttribute("aria-hidden", "false");
+      tooltip.classList.add("is-open");
+      requestAnimationFrame(() => {
+        if (activeRef === btn) positionTooltip(btn);
+      });
+    }
+
+    function scheduleHideTooltip(delay = 140) {
+      if (hideTimer) clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => {
+        if (activeRef && activeRef.matches(":hover")) return;
+        activeRef = null;
+        if (!tooltip) return;
+        tooltip.classList.remove("is-open");
+        tooltip.setAttribute("aria-hidden", "true");
+      }, delay);
+    }
+
+    function hideTooltipImmediate() {
+      if (hideTimer) {
+        clearTimeout(hideTimer);
+        hideTimer = null;
+      }
+      activeRef = null;
       if (!tooltip) return;
       tooltip.classList.remove("is-open");
       tooltip.setAttribute("aria-hidden", "true");
     }
 
-    document.addEventListener("mouseover", (e) => {
-      const ref = e.target.closest(".fn-ref");
-      if (ref) showTooltip(ref);
+    const fnRefs = Array.from(document.querySelectorAll(".fn-ref"));
+    fnRefs.forEach((ref) => {
+      ref.addEventListener("pointerenter", () => showTooltip(ref));
+      ref.addEventListener("mouseenter", () => showTooltip(ref));
+      ref.addEventListener("focus", () => showTooltip(ref));
+      ref.addEventListener("pointerleave", () => scheduleHideTooltip(140));
+      ref.addEventListener("mouseleave", () => scheduleHideTooltip(140));
+      ref.addEventListener("blur", () => hideTooltipImmediate());
     });
 
-    document.addEventListener("mouseout", (e) => {
-      const ref = e.target.closest(".fn-ref");
-      if (ref) hideTooltip();
-    });
+    // Global capture + bounding-rect fallback guarantees footnotes inside 3D-tilted & scrolled containers ALWAYS trigger cleanly
+    window.addEventListener(
+      "pointermove",
+      (e) => {
+        let el = e.target && e.target.closest ? e.target.closest(".fn-ref") : null;
+        if (!el) {
+          for (let i = 0; i < fnRefs.length; i++) {
+            const btn = fnRefs[i];
+            const r = btn.getBoundingClientRect();
+            if (
+              r.width > 0 &&
+              r.height > 0 &&
+              e.clientX >= r.left - 4 &&
+              e.clientX <= r.right + 4 &&
+              e.clientY >= r.top - 4 &&
+              e.clientY <= r.bottom + 4
+            ) {
+              el = btn;
+              break;
+            }
+          }
+        }
+        if (el) {
+          if (activeRef !== el || !tooltip.classList.contains("is-open")) {
+            showTooltip(el);
+          } else {
+            if (hideTimer) {
+              clearTimeout(hideTimer);
+              hideTimer = null;
+            }
+            positionTooltip(el);
+          }
+        } else if (activeRef) {
+          const r = activeRef.getBoundingClientRect();
+          const pad = 10;
+          const stillNear =
+            e.clientX >= r.left - pad &&
+            e.clientX <= r.right + pad &&
+            e.clientY >= r.top - pad &&
+            e.clientY <= r.bottom + pad;
+          if (!stillNear) {
+            scheduleHideTooltip(90);
+          }
+        }
+      },
+      { capture: true, passive: true }
+    );
+
+    window.addEventListener("scroll", () => {
+      if (activeRef && tooltip && tooltip.classList.contains("is-open")) {
+        positionTooltip(activeRef);
+      }
+    }, { passive: true });
 
     document.addEventListener("click", (e) => {
-      const ref = e.target.closest(".fn-ref");
+      const ref = e.target && e.target.closest ? e.target.closest(".fn-ref") : null;
       if (!ref) return;
       e.preventDefault();
-      hideTooltip();
+      hideTooltipImmediate();
       const fnId = ref.dataset.fn;
       switchTab("wiki", { scrollTarget: `#fn-item-${fnId}` });
 
