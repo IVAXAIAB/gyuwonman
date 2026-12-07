@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 280" role="img" aria-label="규원">
+  <defs>
+    <!-- Pure Soft Radiant Outer Glow Only -->
+    <filter id="pureOuterGlow" x="-25%" y="-30%" width="150%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blurWide"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.36" result="glowColorWide"/>
+      <feComposite in="glowColorWide" in2="blurWide" operator="in" result="softWide"/>
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blurTight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.54" result="glowColorTight"/>
+      <feComposite in="glowColorTight" in2="blurTight" operator="in" result="softTight"/>
+
+      <feMerge>
+        <feMergeNode in="softWide"/>
+        <feMergeNode in="softTight"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Pure Monochrome Solid White CHZZK-Style Korean Typography: 규원 (FIXED ㅓ stroke in 원!) -->
+  <g transform="translate(56, 22) skewX(-9)" fill="#FFFFFF" filter="url(#pureOuterGlow)">
+    <!-- ========== 규 ========== -->
+    <!-- ㄱ -->
+    <polygon points="18,16 264,16 250,56 226,136 176,136 196,56 4,56"/>
+    <!-- ㅠ horizontal bar -->
+    <polygon points="0,152 296,152 282,192 12,192"/>
+    <!-- ㅠ left & right vertical strokes -->
+    <polygon points="64,186 114,186 102,244 52,244"/>
+    <polygon points="172,186 222,186 210,244 160,244"/>
+
+    <!-- ========== 원 (ㅇ + ㅜ + ㅓ + ㄴ) ========== -->
+    <!-- ㅇ: Geometric Octagonal-Bevel Ring -->
+    <path fill-rule="evenodd" d="M364,16 L502,16 L522,38 L512,92 L486,116 L348,116 L328,94 L338,40 Z M384,48 L380,84 L468,84 L472,48 Z"/>
+    <!-- ㅜ: Horizontal bar + vertical center stem -->
+    <polygon points="326,128 532,128 520,162 314,162"/>
+    <polygon points="406,156 454,156 446,188 398,188"/>
+    <!-- ㅓ: Horizontal inner tick pointing left from vertical stroke (Makes it clearly 원, NOT 윈!) -->
+    <polygon points="528,88 594,88 586,124 520,124"/>
+    <!-- ㅓ: Tall vertical stroke on right -->
+    <polygon points="586,16 638,16 614,188 562,188"/>
+    <!-- ㄴ: Sharp chamfered final consonant spanning cleanly under 원 -->
+    <polygon points="354,192 406,192 398,216 616,216 606,252 344,252"/>
+  </g>
+</svg>

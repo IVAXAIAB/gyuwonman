@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bgStudio" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1824"/>
+      <stop offset="55%" stop-color="#121017"/>
+      <stop offset="100%" stop-color="#09090D"/>
+    </linearGradient>
+    <radialGradient id="rimMag" cx="78%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#FF2E9F" stop-opacity="0.62"/>
+      <stop offset="46%" stop-color="#D1167F" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rimViolet" cx="22%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#09090D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silBody" x1="15%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#292732"/>
+      <stop offset="48%" stop-color="#16151C"/>
+      <stop offset="100%" stop-color="#0C0C10"/>
+    </linearGradient>
+    <linearGradient id="magEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7AC6"/>
+      <stop offset="50%" stop-color="#FF2E9F"/>
+      <stop offset="100%" stop-color="#7B0B4E"/>
+    </linearGradient>
+    <pattern id="portraitDots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#FFFFFF" opacity="0.06"/>
+    </pattern>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bgStudio)"/>
+  <rect width="600" height="600" fill="url(#rimMag)"/>
+  <rect width="600" height="600" fill="url(#rimViolet)"/>
+  <rect width="600" height="600" fill="url(#portraitDots)"/>
+
+  <!-- Volumetric Studio Halo -->
+  <circle cx="300" cy="252" r="176" fill="none" stroke="rgba(255,46,159,0.2)" stroke-width="1.2"/>
+  <circle cx="300" cy="252" r="134" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3 6"/>
+
+  <!-- Magenta Rim Glow Behind Silhouette -->
+  <path d="M126,600 C138,472 195,420 250,404 L250,352 C226,334 214,296 214,244 C214,166 254,122 308,122 C364,122 400,168 398,242 C396,294 382,332 356,352 L356,404 C416,422 468,474 480,600 Z"
+        fill="none" stroke="url(#magEdge)" stroke-width="7" opacity="0.65" filter="url(#glowSoft)"/>
+
+  <!-- Shoulders & Jacket -->
+  <path d="M112,600 C124,468 186,412 252,396 L354,396 C420,412 480,468 492,600 Z" fill="url(#silBody)"/>
+  <path d="M236,402 L302,486 L368,402" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="2.2"/>
+  <path d="M266,346 L266,412 C286,426 320,426 340,412 L340,346 Z" fill="#15141B"/>
+  <!-- Head & Layered Hair -->
+  <path d="M222,238 C216,178 248,124 306,120 C358,116 398,154 398,218 C406,232 402,258 390,276 C384,322 356,364 304,366 C254,364 228,324 224,274 C214,262 214,246 222,238 Z"
+        fill="url(#silBody)"/>
+  <path d="M218,226 C216,164 252,114 312,112 C366,110 404,148 408,204 C394,186 376,174 352,172 C328,170 296,178 272,194 C250,208 232,216 218,226 Z"
+        fill="#1E1C26"/>
+
+  <!-- Vivid Magenta Rim Highlight -->
+  <path d="M372,150 C398,178 404,228 389,278 C382,308 366,336 345,352"
+        fill="none" stroke="url(#magEdge)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M364,402 C416,418 462,462 480,552"
+        fill="none" stroke="url(#magEdge)" stroke-width="2.6" stroke-linecap="round" opacity="0.88"/>
+  <path d="M224,218 C222,170 250,130 296,122"
+        fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Headphones Around Neck -->
+  <path d="M236,396 C236,448 264,474 302,474 C340,474 368,448 368,396"
+        fill="none" stroke="#2D2B38" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="236" cy="404" rx="22" ry="30" transform="rotate(-14 236 404)" fill="#201E28" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <ellipse cx="368" cy="404" rx="22" ry="30" transform="rotate(14 368 404)" fill="#201E28" stroke="url(#magEdge)" stroke-width="1.8"/>
+  <circle cx="372" cy="404" r="5" fill="#FF2E9F"/>
+
+  <!-- Broadcast Viewfinder Detail -->
+  <circle cx="534" cy="44" r="4.5" fill="#FF2E9F"/>
+  <text x="492" y="48" fill="rgba(255,255,255,0.58)" font-family="monospace" font-size="11" letter-spacing="1.5">LIVE</text>
+</svg>

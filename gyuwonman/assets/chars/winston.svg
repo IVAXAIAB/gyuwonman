@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#4A74B8"/><stop offset="100%" stop-color="#131A29"/></radialGradient>
+    <linearGradient id="v" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B8E4FF"/><stop offset="100%" stop-color="#3A8BFF"/></linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="url(#g)"/>
+  <!-- Gorilla silhouette + iconic round Tesla glasses -->
+  <path d="M18,64 C18,46 25,22 40,22 C55,22 62,46 62,64 Z" fill="#1E2430" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+  <circle cx="31" cy="39" r="7.5" fill="url(#v)" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="49" cy="39" r="7.5" fill="url(#v)" stroke="#FFFFFF" stroke-width="1.6"/>
+  <line x1="38.5" y1="39" x2="41.5" y2="39" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M27,54 Q40,59 53,54" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-linecap="round"/>
+</svg>

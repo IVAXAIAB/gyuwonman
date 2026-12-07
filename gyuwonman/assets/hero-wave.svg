@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Motion-Graphics Fine Film Grain -->
+    <filter id="aeGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.94  0 0 0 0 0.98  0 0 0 0.08 0" in="noise" result="grain"/>
+      <feComposite operator="in" in="grain" in2="SourceGraphic"/>
+    </filter>
+    <!-- Soft Motion-Graphic Volumetric Blur -->
+    <filter id="bloom" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+    <filter id="midBloom" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <!-- Tiny After Effects Micro-Dot Halftone Pattern -->
+    <pattern id="microDots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#FFFFFF" opacity="0.075"/>
+    </pattern>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070B"/>
+      <stop offset="45%" stop-color="#110B14"/>
+      <stop offset="100%" stop-color="#060609"/>
+    </linearGradient>
+    <radialGradient id="magBlob1" cx="22%" cy="28%" r="54%">
+      <stop offset="0%" stop-color="#FF2E9F" stop-opacity="0.85"/>
+      <stop offset="42%" stop-color="#C81478" stop-opacity="0.45"/>
+      <stop offset="76%" stop-color="#4A0A3C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="magBlob2" cx="78%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#FF4BB0" stop-opacity="0.62"/>
+      <stop offset="38%" stop-color="#8A149E" stop-opacity="0.34"/>
+      <stop offset="75%" stop-color="#22092B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="magBlob3" cx="50%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#E81C8F" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#350B2E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silkGradA" x1="0%" y1="0%" x2="100%" y2="90%">
+      <stop offset="0%" stop-color="#FF54B6" stop-opacity="0.72"/>
+      <stop offset="40%" stop-color="#D91680" stop-opacity="0.42"/>
+      <stop offset="78%" stop-color="#2B0928" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="silkGradB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF8AD0" stop-opacity="0.45"/>
+      <stop offset="38%" stop-color="#E81C8F" stop-opacity="0.32"/>
+      <stop offset="76%" stop-color="#511070" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vignetteBottom" x1="0%" y1="52%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07070A" stop-opacity="0"/>
+      <stop offset="78%" stop-color="#07070A" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#07070A" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Obsidian Base -->
+  <rect width="1600" height="960" fill="url(#bgDark)"/>
+
+  <!-- Lush Volumetric Gradient Orbs (Motion-Graphics Feel, Zero Harsh Lines) -->
+  <rect width="1600" height="960" fill="url(#magBlob1)"/>
+  <rect width="1600" height="960" fill="url(#magBlob2)"/>
+  <rect width="1600" height="960" fill="url(#magBlob3)"/>
+
+  <!-- Fluid Soft Gradient Aura Waves (Heavily Blurred for Organic Depth) -->
+  <ellipse cx="420" cy="310" rx="520" ry="210" transform="rotate(-14 420 310)" fill="url(#silkGradA)" filter="url(#bloom)"/>
+  <ellipse cx="1160" cy="430" rx="540" ry="230" transform="rotate(16 1160 430)" fill="url(#silkGradB)" filter="url(#bloom)"/>
+  <path d="M-80,540 C260,300 620,660 980,380 C1240,180 1440,340 1680,180 L1680,680 C1340,780 1040,520 680,740 C340,940 100,720 -80,820 Z"
+        fill="url(#silkGradA)" opacity="0.58" filter="url(#midBloom)"/>
+
+  <!-- Subtle After Effects Micro-Dot Pattern -->
+  <rect width="1600" height="960" fill="url(#microDots)"/>
+
+  <!-- Bottom Contrast Vignette for CHZZK-Style Wordmark -->
+  <rect width="1600" height="960" fill="url(#vignetteBottom)"/>
+
+  <!-- Motion-Graphics Fine Grain Overlay -->
+  <rect width="1600" height="960" fill="#FFFFFF" opacity="0.01" filter="url(#aeGrain)"/>
+</svg>

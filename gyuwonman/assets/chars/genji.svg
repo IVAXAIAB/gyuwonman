@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#4EE872"/><stop offset="100%" stop-color="#112116"/></radialGradient>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="url(#g)"/>
+  <!-- Genji Cyber-Ninja Helm & Glowing Emerald Visor -->
+  <polygon points="40,14 60,30 56,58 40,68 24,58 20,30" fill="#23282C" stroke="rgba(255,255,255,0.28)" stroke-width="1.3"/>
+  <path d="M22,38 Q40,46 58,38 L55,44 Q40,51 25,44 Z" fill="#63FF7B"/>
+  <polygon points="36,22 44,22 42,33 38,33" fill="#63FF7B" opacity="0.8"/>
+</svg>

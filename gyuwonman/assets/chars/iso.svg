@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#18102B"/></radialGradient>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="url(#g)"/>
+  <!-- Iso Double-Tap Violet Energy Prism Shield -->
+  <polygon points="40,14 62,28 62,52 40,66 18,52 18,28" fill="rgba(167,139,250,0.22)" stroke="#C4B5FD" stroke-width="2"/>
+  <polygon points="40,24 53,33 53,47 40,56 27,47 27,33" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="40" cy="40" r="6" fill="#EDE9FE"/>
+</svg>

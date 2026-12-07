@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Overwatch Signature Orange-Amber Palette -->
+    <linearGradient id="owSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E130B"/>
+      <stop offset="48%" stop-color="#361E0D"/>
+      <stop offset="100%" stop-color="#110B08"/>
+    </linearGradient>
+    <radialGradient id="owSun" cx="76%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#FFB43B" stop-opacity="0.72"/>
+      <stop offset="38%" stop-color="#F99E1A" stop-opacity="0.4"/>
+      <stop offset="72%" stop-color="#D95D14" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#110B08" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="owBldg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A2B16"/>
+      <stop offset="100%" stop-color="#140C08"/>
+    </linearGradient>
+    <linearGradient id="owRingOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD073"/>
+      <stop offset="100%" stop-color="#F99E1A"/>
+    </linearGradient>
+    <linearGradient id="owReadScrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#100B08" stop-opacity="0.86"/>
+      <stop offset="56%" stop-color="#100B08" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#100B08" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="owBlur"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+
+  <!-- Overwatch Representative Sunlit Future-City Watchpoint Backdrop (Orange Theme) -->
+  <rect width="640" height="260" fill="url(#owSky)"/>
+  <rect width="640" height="260" fill="url(#owSun)"/>
+
+  <!-- Volumetric Warm Orange Sunbeams -->
+  <polygon points="470,0 592,0 380,260 274,260" fill="#FFB84D" opacity="0.14" filter="url(#owBlur)"/>
+  <polygon points="560,0 640,0 520,260 440,260" fill="#FFFFFF" opacity="0.08" filter="url(#owBlur)"/>
+
+  <!-- Futuristic Overwatch Skyline Silhouette -->
+  <g fill="url(#owBldg)" opacity="0.76">
+    <polygon points="0,260 0,168 48,154 78,176 78,260"/>
+    <polygon points="70,260 92,130 140,120 156,154 156,260"/>
+    <polygon points="148,260 174,162 240,148 258,180 258,260"/>
+    <polygon points="246,260 284,114 334,126 346,260"/>
+    <polygon points="342,260 368,172 442,160 462,260"/>
+    <polygon points="486,260 518,128 576,108 612,146 640,136 640,260"/>
+  </g>
+  <path d="M0,214 Q320,174 640,206" fill="none" stroke="#FF9C1A" stroke-width="1.6" opacity="0.46"/>
+  <path d="M0,224 Q320,188 640,218" fill="none" stroke="#FFFFFF" stroke-width="0.9" opacity="0.24"/>
+
+  <!-- Official-Style Overwatch 2 Logo Emblem (Orange + White) -->
+  <g transform="translate(514, 126)" opacity="0.92">
+    <circle cx="0" cy="0" r="64" fill="rgba(22,13,8,0.58)" stroke="rgba(255,168,54,0.4)" stroke-width="1.6"/>
+    <path d="M-40,-16 A44,44 0 1,0 40,-16" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+    <path d="M-30,-32 A44,44 0 0,1 30,-32" fill="none" stroke="url(#owRingOrange)" stroke-width="9"/>
+    <polygon points="-28,22 -5,-20 -2,5 -12,22" fill="#FFFFFF"/>
+    <polygon points="28,22 5,-20 2,5 12,22" fill="#FFFFFF"/>
+    <text x="0" y="54" text-anchor="middle" fill="#FFD699" font-family="sans-serif" font-weight="900" font-size="11" letter-spacing="2.2">OVERWATCH 2</text>
+  </g>
+
+  <rect width="640" height="260" fill="url(#owReadScrim)"/>
+</svg>

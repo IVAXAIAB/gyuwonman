@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Valorant Ascendant 1 3D Emblem">
+  <defs>
+    <radialGradient id="valGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3BF5A7" stop-opacity="0.5"/>
+      <stop offset="56%" stop-color="#119E63" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="emeraldLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8FFE1"/>
+      <stop offset="38%" stop-color="#2AE394"/>
+      <stop offset="76%" stop-color="#0D8C58"/>
+      <stop offset="100%" stop-color="#06452B"/>
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#19B978"/>
+      <stop offset="100%" stop-color="#063B25"/>
+    </linearGradient>
+    <linearGradient id="slateFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58666E"/>
+      <stop offset="50%" stop-color="#252C32"/>
+      <stop offset="100%" stop-color="#12161A"/>
+    </linearGradient>
+    <filter id="gemShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+
+  <circle cx="110" cy="110" r="102" fill="url(#valGlow)"/>
+
+  <g filter="url(#gemShadow)">
+    <!-- Sculpted Metallic Winged Frame (Valorant Ascendant Silhouette) -->
+    <polygon points="18,92 68,54 78,108 32,126" fill="url(#slateFrame)" stroke="#68F5BA" stroke-width="1"/>
+    <polygon points="202,92 152,54 142,108 188,126" fill="url(#slateFrame)" stroke="#68F5BA" stroke-width="1"/>
+    <polygon points="36,132 76,120 84,154 48,158" fill="url(#emeraldDark)" stroke="#A7FFDA" stroke-width="0.9"/>
+    <polygon points="184,132 144,120 136,154 172,158" fill="url(#emeraldDark)" stroke="#A7FFDA" stroke-width="0.9"/>
+
+    <!-- Top Emerald Crown Spire -->
+    <polygon points="110,16 128,48 110,60 92,48" fill="url(#emeraldLight)" stroke="#D9FFF0" stroke-width="1.1"/>
+
+    <!-- Outer Faceted Diamond Housing -->
+    <polygon points="110,36 168,106 110,192 52,106" fill="url(#slateFrame)" stroke="#88FFCE" stroke-width="1.5"/>
+
+    <!-- Main 3D Crystalline Emerald Core -->
+    <polygon points="110,50 156,106 110,176 64,106" fill="url(#emeraldLight)"/>
+    <!-- Crystalline Facet Planes -->
+    <polygon points="110,50 156,106 110,106" fill="#0C7A4D" opacity="0.45"/>
+    <polygon points="110,106 156,106 110,176" fill="#054229" opacity="0.58"/>
+    <polygon points="110,50 64,106 110,106" fill="#D4FFEE" opacity="0.32"/>
+
+    <!-- Ascendant I Center Pillar Crystal -->
+    <polygon points="110,74 126,106 110,144 94,106" fill="#E8FFF6" stroke="#22D98B" stroke-width="1.4"/>
+    <polygon points="110,74 126,106 110,144" fill="#32E396" opacity="0.52"/>
+  </g>
+</svg>

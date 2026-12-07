@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#FF7B29"/><stop offset="100%" stop-color="#291008"/></radialGradient>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="url(#g)"/>
+  <!-- Phoenix Blazing Solar Flame Crest -->
+  <path d="M40,12 C52,24 62,38 56,56 C52,64 46,68 40,68 C34,68 28,64 24,56 C18,38 28,24 40,12 Z" fill="#FF9838"/>
+  <path d="M40,24 C48,34 52,44 48,56 C46,61 43,64 40,64 C37,64 34,61 32,56 C28,44 32,34 40,24 Z" fill="#FFE680"/>
+  <polygon points="32,46 48,46 44,58 36,58" fill="#23120C"/>
+</svg>

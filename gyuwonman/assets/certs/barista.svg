@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#362216"/><stop offset="100%" stop-color="#180E08"/></linearGradient></defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)" stroke="#E3A869" stroke-width="2.4"/>
+  <!-- Minimalist Barista Espresso Cup & Steam Symbol -->
+  <path d="M16,28 H42 V40 A11,11 0 0,1 31,51 H27 A11,11 0 0,1 16,40 Z" fill="rgba(227,168,105,0.22)" stroke="#F5CA98" stroke-width="2.2"/>
+  <path d="M42,31 H46 A5,5 0 0,1 46,41 H42" fill="none" stroke="#F5CA98" stroke-width="2.2"/>
+  <path d="M24,22 Q26,17 24,13 M32,22 Q34,17 32,13" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="g" cx="35%" cy="28%" r="70%"><stop offset="0%" stop-color="#FF69B4"/><stop offset="100%" stop-color="#291222"/></radialGradient>
+  </defs>
+  <rect width="80" height="80" rx="18" fill="url(#g)"/>
+  <!-- D.Va MEKA Bunny Ears & Pink-Cyan Visor -->
+  <polygon points="24,14 34,32 22,34" fill="#FF85C8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <polygon points="56,14 46,32 58,34" fill="#FF85C8" stroke="#FFFFFF" stroke-width="1.2"/>
+  <circle cx="40" cy="46" r="19" fill="#231826" stroke="#FF85C8" stroke-width="1.6"/>
+  <path d="M27,44 Q40,38 53,44 L50,52 Q40,56 30,52 Z" fill="#59E8FF"/>
+  <path d="M25,52 L29,56 M55,52 L51,56" stroke="#FF5DA8" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

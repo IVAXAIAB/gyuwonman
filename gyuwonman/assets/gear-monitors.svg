@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440">
+  <defs>
+    <filter id="monShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <filter id="biasGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <pattern id="aeDotsMon" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="0.6" fill="#FFFFFF" opacity="0.08"/>
+    </pattern>
+    <linearGradient id="screenMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E3042"/>
+      <stop offset="38%" stop-color="#151621"/>
+      <stop offset="100%" stop-color="#08080E"/>
+    </linearGradient>
+    <linearGradient id="standMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B5E76"/>
+      <stop offset="48%" stop-color="#282A38"/>
+      <stop offset="100%" stop-color="#101119"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="46%" stop-color="#FF2E9F" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Volumetric Rear Monitor Bias Glow -->
+  <ellipse cx="470" cy="184" rx="232" ry="110" fill="#FF2E9F" opacity="0.16" filter="url(#biasGlow)"/>
+
+  <!-- Tight Grounded Contact Shadows Under Monitor Stands -->
+  <ellipse cx="472" cy="396" rx="164" ry="18" fill="#000000" opacity="0.96" filter="url(#monShadow)"/>
+  <ellipse cx="168" cy="382" rx="116" ry="15" fill="#000000" opacity="0.94" filter="url(#monShadow)"/>
+
+  <!-- SUB MONITOR: BENQ ZOWIE XL2411K (Grounded Left) -->
+  <polygon points="100,366 178,346 234,364 202,382 130,386" fill="url(#standMetal)" stroke="rgba(255,255,255,0.3)" stroke-width="1.2"/>
+  <polygon points="100,366 130,386 130,395 100,375" fill="#151620"/>
+  <polygon points="130,386 202,382 202,391 130,395" fill="#222432"/>
+  <polygon points="154,256 178,252 180,360 156,364" fill="url(#standMetal)" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+  <polygon points="20,122 36,114 44,314 28,308" fill="#383A4E" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <polygon points="20,122 246,74 256,78 36,114" fill="#4B4E66"/>
+  <polygon points="36,114 256,78 260,292 44,314" fill="#191A25" stroke="rgba(255,255,255,0.32)" stroke-width="1.5"/>
+  <polygon points="46,124 248,91 252,278 53,300" fill="url(#screenMain)" stroke="rgba(255,255,255,0.12)" stroke-width="0.9"/>
+  <polygon points="46,124 248,91 252,278 53,300" fill="url(#aeDotsMon)" opacity="0.72"/>
+  <polygon points="46,124 146,108 106,294 53,300" fill="url(#sheenGrad)"/>
+
+  <!-- MAIN MONITOR: DELL ALIENWARE AW2523HF (Grounded Center 360Hz) -->
+  <polygon points="366,376 420,350 534,350 584,378 532,396 412,396" fill="url(#standMetal)" stroke="rgba(255,255,255,0.34)" stroke-width="1.3"/>
+  <polygon points="366,376 412,396 412,406 366,386" fill="#141520"/>
+  <polygon points="412,396 532,396 532,406 412,406" fill="#242636"/>
+  <polygon points="532,396 584,378 584,388 532,406" fill="#11121B"/>
+  <polygon points="386,376 428,358 524,358 562,378 522,388 422,388" fill="#151621"/>
+
+  <polygon points="448,250 496,250 486,370 458,370" fill="url(#standMetal)" stroke="rgba(255,255,255,0.28)" stroke-width="1.1"/>
+  <rect x="467" y="308" width="10" height="30" rx="5" fill="#09090F"/>
+
+  <!-- 3D Extruded Monitor Housing -->
+  <rect x="272" y="57" width="414" height="242" rx="9" fill="#323446" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+  <rect x="266" y="64" width="414" height="242" rx="8" fill="#181924" stroke="rgba(255,255,255,0.38)" stroke-width="1.6"/>
+  <line x1="276" y1="64.5" x2="672" y2="64.5" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="1.5"/>
+  <line x1="536" y1="64.5" x2="672" y2="64.5" stroke="#FF2E9F" stroke-opacity="0.92" stroke-width="1.8"/>
+
+  <rect x="273" y="71" width="400" height="220" rx="4" fill="url(#screenMain)" stroke="rgba(255,255,255,0.12)" stroke-width="0.9"/>
+  <rect x="273" y="71" width="400" height="220" rx="4" fill="url(#aeDotsMon)" opacity="0.8"/>
+  <polygon points="273,71 456,71 370,291 273,291" fill="url(#sheenGrad)"/>
+  <circle cx="658" cy="297" r="3.2" fill="#FF2E9F"/>
+</svg>

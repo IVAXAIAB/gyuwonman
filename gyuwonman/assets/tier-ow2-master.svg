@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Overwatch 2 Master Green 3D Emblem">
+  <defs>
+    <radialGradient id="owGreenGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#6AFF7D" stop-opacity="0.52"/>
+      <stop offset="56%" stop-color="#19B546" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="limeBright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCFFE0"/>
+      <stop offset="34%" stop-color="#5CF26E"/>
+      <stop offset="72%" stop-color="#1AB846"/>
+      <stop offset="100%" stop-color="#0A5C22"/>
+    </linearGradient>
+    <linearGradient id="limeWing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7BFF8D"/>
+      <stop offset="52%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#0A4D1E"/>
+    </linearGradient>
+    <linearGradient id="limeCore" x1="18%" y1="0%" x2="82%" y2="100%">
+      <stop offset="0%" stop-color="#F2FFF4"/>
+      <stop offset="42%" stop-color="#63FF7B"/>
+      <stop offset="100%" stop-color="#129E3B"/>
+    </linearGradient>
+    <linearGradient id="metalBezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64786A"/>
+      <stop offset="50%" stop-color="#222E26"/>
+      <stop offset="100%" stop-color="#0D1410"/>
+    </linearGradient>
+    <filter id="owDrop3d" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.72"/>
+    </filter>
+  </defs>
+
+  <circle cx="110" cy="110" r="102" fill="url(#owGreenGlow)"/>
+
+  <!-- Overwatch 2 Master Vibrant Lime-Green Multi-Faceted Symmetrical Winged Crest -->
+  <g filter="url(#owDrop3d)">
+    <!-- Upper Swept Angular Master Wings -->
+    <polygon points="14,62 64,76 54,112 10,90" fill="url(#limeWing)" stroke="#C8FFD0" stroke-width="1"/>
+    <polygon points="24,102 64,112 60,144 22,126" fill="url(#limeBright)" stroke="#C8FFD0" stroke-width="0.9"/>
+    <polygon points="206,62 156,76 166,112 210,90" fill="url(#limeWing)" stroke="#C8FFD0" stroke-width="1"/>
+    <polygon points="196,102 156,112 160,144 198,126" fill="url(#limeBright)" stroke="#C8FFD0" stroke-width="0.9"/>
+
+    <!-- Top Angular Crown Apex -->
+    <polygon points="110,16 136,46 110,60 84,46" fill="url(#limeBright)" stroke="#E5FFE9" stroke-width="1.2"/>
+    <polygon points="110,16 136,46 110,60" fill="#0B6124" opacity="0.32"/>
+
+    <!-- Main 3D Armored Shield Frame -->
+    <polygon points="110,36 168,62 158,144 110,196 62,144 52,62" fill="url(#metalBezel)" stroke="#8AFF9A" stroke-width="1.6"/>
+    <!-- Inner Recessed Metallic Cavity -->
+    <polygon points="110,48 156,70 148,138 110,180 72,138 64,70" fill="#0D1F13" stroke="#2EDB57" stroke-width="1.2"/>
+
+    <!-- Faceted 3D Glowing Green Core with Iconic Center Split Line -->
+    <polygon points="110,58 146,82 138,134 110,166 82,134 74,82" fill="url(#limeCore)"/>
+    <polygon points="110,58 146,82 138,134 110,166" fill="#0E702B" opacity="0.38"/>
+    <!-- Sharp Vertical Center Split Line -->
+    <line x1="110" y1="58" x2="110" y2="166" stroke="#0B3B19" stroke-width="2.4"/>
+    <polygon points="110,80 128,110 110,140 92,110" fill="#ECFFF0" stroke="#48F268" stroke-width="1.4"/>
+    <polygon points="110,80 128,110 110,140" fill="#32DE58" opacity="0.45"/>
+
+    <!-- Lower V-Chevron Wing -->
+    <polygon points="74,162 110,188 146,162 136,180 110,204 84,180" fill="url(#limeBright)" stroke="#D4FFDB" stroke-width="0.9"/>
+  </g>
+</svg>
